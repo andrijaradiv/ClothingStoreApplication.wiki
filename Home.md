@@ -22,3 +22,23 @@ The Login class proivdes several functions for the user to interact with:
 * Register: The user can click the btnRegister button to open a Register dialog and create a new account.
 * Log in as gust: The user can click the btnGuest button to log in as a guest.
 
+## **Catalog and item java file**
+The [Catalog.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Catalog.java) file implements a basic e-commerce catalog. It uses the javax.swing package to create a graphical user interface. The program allows users to view and select items from a catalog and add them to a cart for checkout.
+
+**### Classes**
+The program consists of two classes:
+
+[Item.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Item.java): This file represents an item in the catalog, with properties such as name, category, size, price, and image.
+
+[Catalog.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Catalog.java): This class extends the JDialog class and implements the catalog interface. It creates a panel with a table that displays the items in the catalog, a filter dropdown to filter items by category, and buttons to navigate back to the login page or proceed to checkout.
+
+Features
+The catalog interface has the following features:
+
+Filter: Users can filter items by category using a dropdown menu at the top of the interface.
+
+Table: The table displays items in the catalog and includes columns for the item name, size, price, and image.
+
+Add to Cart: Users can add items to the cart by clicking the "Add to Cart" button in the "Action" column of the table.
+
+Back and Checkout buttons: The "Back" button allows users to navigate back to the login page, and the "Checkout" button allows users to proceed to checkout.
