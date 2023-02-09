@@ -46,3 +46,10 @@ Back and Checkout buttons: The "Back" button allows users to navigate back to th
 
 The [Cart.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Cart.java) which represents a shopping cart int the app. The cart contains a list of items and calculates the total cost including tax, of all the items added in the cart.
 To use the Cart class, it creates an instance of the class and add items to it using the addItem method. It access the total cost, including tax and it calls the getTotal method.
+
+## **App Java file**
+
+[App.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/App.java) class contains the main method of the application and also it contains the code for a simple application that connects to a MySQL database.
+It requires two libraries :
+* java.sql.Connection
+* java.sql.DriverManager
