@@ -5,6 +5,15 @@ Clothing4You is an application made to do shopping for our valued customers. It 
 The customer should be able to register in our app through a few simple steps. Next, they should be able to look through all the products which are displayed. Users should be able to scroll and look at some beautiful styles and proceed to buying options. Our app will be efficient to do the checkout process for the registered customers as it provides delivery  and nearby pickup options.
 
 
+## **App and Java Database Connectivity (JDBC) file**
+
+[App.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/App.java) class contains the main method of the application and also it contains the code for a simple application that connects to a MySQL database.
+It requires two libraries :
+* java.sql.Connection
+* java.sql.DriverManager
+
+The [JDBC.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/JDBC.java) provides a simple and convenient way to interact with a MySQL database. This class contains methods for executing SQL queries and retrieving results from the database.
+
 ## **Register Class**
 
 The [Register.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Register.java) and [Register.form](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Register.form) creates a Register form to allow the user to sign up to the application. It has fields to input Name, UserName, Email, Password and Confirm Password. Once the user submits the form by clicking on Register button, it compares the password and confirm password. If they match, it creates a user object and logs in the user to the application. If the password and confirm password do not match, an error message is displayed. The user also has the option to go back to the login page by clicking on Back button. 
@@ -47,11 +56,3 @@ Back and Checkout buttons: The "Back" button allows users to navigate back to th
 The [Cart.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Cart.java) which represents a shopping cart int the app. The cart contains a list of items and calculates the total cost including tax, of all the items added in the cart.
 To use the Cart class, it creates an instance of the class and add items to it using the addItem method. It access the total cost, including tax and it calls the getTotal method.
 
-## **App and Java Database Connectivity (JDBC) file**
-
-[App.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/App.java) class contains the main method of the application and also it contains the code for a simple application that connects to a MySQL database.
-It requires two libraries :
-* java.sql.Connection
-* java.sql.DriverManager
-
-The [JDBC.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/JDBC.java) provides a simple and convenient way to interact with a MySQL database. This class contains methods for executing SQL queries and retrieving results from the database.
