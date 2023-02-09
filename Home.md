@@ -25,7 +25,6 @@ The Login class proivdes several functions for the user to interact with:
 ## **Catalog and item java file**
 The [Catalog.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Catalog.java) file implements a basic e-commerce catalog. It uses the javax.swing package to create a graphical user interface. The program allows users to view and select items from a catalog and add them to a cart for checkout.
 
-**### Classes**
 The program consists of two classes:
 
 [Item.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Item.java): This file represents an item in the catalog, with properties such as name, category, size, price, and image.
