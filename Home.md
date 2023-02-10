@@ -56,3 +56,14 @@ Back and Checkout buttons: The "Back" button allows users to navigate back to th
 The [Cart.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Cart.java) which represents a shopping cart int the app. The cart contains a list of items and calculates the total cost including tax, of all the items added in the cart.
 To use the Cart class, it creates an instance of the class and add items to it using the addItem method. It access the total cost, including tax and it calls the getTotal method.
 
+## **CheckoutPage class**
+
+The [CheckoutPage.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/checkoutPage/app/src/main/java/clothing4you/itr0/CheckoutPage.java) which extends the "JDialog" class from the Java Swing library.
+
+The "CheckoutPage" class has a nummber of private instance variables, including text fields for entering the customer's card name, card number, address, CVC, and expiration date. It also has buttons for cancelling the transaction and submiting the payment information.
+
+The constructro of the "CheckoutPage" class takes a "JFrame" object as its argument and uses it as the parent frame for the dialog. The constructor sets the title of the dialog to "Checkout", sets its content pane to the "checkoutPanel" object, sets its minimum size, and sets the default close operation to dispose the dialog when the close button is clicked. The constructor also sets the dialog to be modal, meaning that the user must interact with the dialog before they can interact with the parent frame.
+
+The "cancelButton" and "submitButton" buttosn each have an action listener that responds to a usre clicking the button. The "cancelButton" listener simply calls the "dispose" method to close the dialog. The "submitButton" listener has a placeholder for adding the card information to a database and verifying the details, but does not actually implement these actions.
+
+The "setVisible" method is called at the end of the constructor to make the dialog visible on the screen.
