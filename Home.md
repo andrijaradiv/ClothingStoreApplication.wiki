@@ -1,4 +1,4 @@
-# **Welcome to the Clothing4You wiki!**
+# **Welcome to the Clothing4You App!**
 
 Clothing4You is an application made to do shopping for our valued customers. It is a clothing app that will be easy to use and simple to buy clothing products for everyday life. It will display the latest fashion so that customers can follow the trend.
 
