@@ -67,3 +67,7 @@ The constructro of the "CheckoutPage" class takes a "JFrame" object as its argum
 The "cancelButton" and "submitButton" buttosn each have an action listener that responds to a usre clicking the button. The "cancelButton" listener simply calls the "dispose" method to close the dialog. The "submitButton" listener has a placeholder for adding the card information to a database and verifying the details, but does not actually implement these actions.
 
 The "setVisible" method is called at the end of the constructor to make the dialog visible on the screen.
+
+## **Return class**
+
+The  https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/Return.java
