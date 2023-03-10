@@ -73,5 +73,12 @@ The  [Return.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/mai
 To use the "Return class" , you need to create an instance of it and pass a "JFrame" object and an "ArrayList" of "Item" objects to its constructor.
 The "JFrame" object is used as the parent frame of the "Return" object, and the "ArrayList" of "Item" objects is used to initialize the items property of the "Return"  object. And as "Return" object is created, various GUI will displayed for the user to start interaction. The user can input the name of the item and number of items and click on "submit" to return the items to the shop. If the process is succeeded then a message will be displayed about success of the returns of the items.
 
+## **WishlistPage class**
+
+The [WishlistPage.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/WishlistPage.java) contains a table that displays a list of items and buttons for adding items to shopping cart and checking out.
+The conmstructor of this class takes a JFrame object and an ArrayList of Item objects as parameters. It creates a JTable and a DefaultTableModel to display the listof items and adds the table to a JScrollPane that is added to center of the panel. It also creates a cart object to hold items that are added to the shopping cart.
+
+In all, this class provides a basic interface for managing a list of items that a user wants to purchase, allowing them to add items to a shopping cart and check out.
+
 
 
