@@ -7,12 +7,9 @@ The customer should be able to register in our app through a few simple steps. N
 
 ## **App and Java Database Connectivity (JDBC) file**
 
-[App.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/App.java) class contains the main method of the application and also it contains the code for a simple application that connects to a MySQL database.
-It requires two libraries :
-* java.sql.Connection
-* java.sql.DriverManager
+[App.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/App.java) is the applications start class and will call the required methods to instantiate the database and begin the application on the login screen.
 
-The [JDBC.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/JDBC.java) provides a simple and convenient way to interact with a MySQL database. This class contains methods for executing SQL queries and retrieving results from the database.
+The [JDBC.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/JDBC.java) provides a variety of methods for interacting with the database. If there is a specific SQL query, there the the database(String) method which allows the user to create their own specialised query.
 
 ## **Register Class**
 
@@ -29,16 +26,13 @@ The Login class proivdes several functions for the user to interact with:
 
 * Log in: The user can enter their username and password into the tfUsername and pfPassword fields, respectively, and click the btnLogin button to log in.
 * Register: The user can click the btnRegister button to open a Register dialog and create a new account.
-* Log in as gust: The user can click the btnGuest button to log in as a guest.
+* Log in as geust: The user can click the btnGuest button to log in as a guest.
 
-## **Catalog and item java file**
+## **Catalog.java**
 The [Catalog.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Catalog.java) file implements a basic e-commerce catalog. It uses the javax.swing package to create a graphical user interface. The program allows users to view and select items from a catalog and add them to a cart for checkout.
 
-The program consists of two classes:
 
-[Item.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Item.java): This file represents an item in the catalog, with properties such as name, category, size, price, and image.
-
-[Catalog.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Catalog.java): This class extends the JDialog class and implements the catalog interface. It creates a panel with a table that displays the items in the catalog, a filter dropdown to filter items by category, and buttons to navigate back to the login page or proceed to checkout.
+This class extends the JDialog class and implements the catalog interface. It creates a panel with a table that displays the items in the catalog, a filter dropdown to filter items by category, and buttons to navigate back to the login page or proceed to checkout.
 
 Features
 The catalog interface has the following features:
