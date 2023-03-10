@@ -70,4 +70,10 @@ The "setVisible" method is called at the end of the constructor to make the dial
 
 ## **Return class**
 
-The  [Return.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/Return.java)
+The  [Return.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/Return.java) is a Java Swing based GUI which extends the "Jdialog" class. It contains various GUI components such as text fields, spinners and buttons to facilitate user interactions. The  [Return.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/Return.java) interacts with an Item class and a Cart class to handle the return of items.
+
+To use the "Return class" , you need to create an instance of it and pass a "JFrame" object and an "ArrayList" of "Item" objects to its constructor.
+The "JFrame" object is used as the parent frame of the "Return" object, and the "ArrayList" of "Item" objects is used to initialize the items property of the "Return"  object. And as "Return" object is created, various GUI will displayed for the user to start interaction. The user can input the name of the item and number of items and click on "submit" to return the items to the shop. If the process is succeeded then a message will be displayed about success of the returns of the items.
+
+
+
