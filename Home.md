@@ -37,18 +37,13 @@ This class extends the JDialog class and implements the catalog interface. It cr
 Features
 The catalog interface has the following features:
 
-Filter: Users can filter items by category using a dropdown menu at the top of the interface.
-
 Table: The table displays items in the catalog and includes columns for the item name, size, price, and image.
 
 Add to Cart: Users can add items to the cart by clicking the "Add to Cart" button in the "Action" column of the table.
 
+Add to Wishlit: Users can add items to a wish list and get notified of price changes. Still in progress.
+
 Back and Checkout buttons: The "Back" button allows users to navigate back to the login page, and the "Checkout" button allows users to proceed to checkout.
-
-## **Cart class**
-
-The [Cart.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/itr0/Cart.java) which represents a shopping cart int the app. The cart contains a list of items and calculates the total cost including tax, of all the items added in the cart.
-To use the Cart class, it creates an instance of the class and add items to it using the addItem method. It access the total cost, including tax and it calls the getTotal method.
 
 ## **CheckoutPage class**
 
