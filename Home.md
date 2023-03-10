@@ -68,6 +68,10 @@ The "cancelButton" and "submitButton" buttosn each have an action listener that 
 
 The "setVisible" method is called at the end of the constructor to make the dialog visible on the screen.
 
+## **OrderSummary class**
+
+The [OrderSummar.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/OrderSummary.java) displays a dialog box that displays an order summary to the user. It extends "Jdilaog" class, which provides a top-level window that can be used to display information or get input from the user. It has different constructors which set ups the display summary page and list of items, its prices and subtotal and tax  to be mentioned in a table format for Order Summary.Different Methods being called to perform the actions to create the Summary page for the user to proceed with. For Instance, getCart() returns the cart object used to calculate the subtotal, tax and total of the items which are meant to be in summary page.
+
 ## **Return class**
 
 The  [Return.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/Return.java) is a Java Swing based GUI which extends the "Jdialog" class. It contains various GUI components such as text fields, spinners and buttons to facilitate user interactions. The  [Return.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/Return.java) interacts with an Item class and a Cart class to handle the return of items.
