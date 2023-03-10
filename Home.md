@@ -70,4 +70,4 @@ The "setVisible" method is called at the end of the constructor to make the dial
 
 ## **Return class**
 
-The  [Return.java(]https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/Return.java)
+The  [Return.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/Return.java)
