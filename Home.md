@@ -80,5 +80,11 @@ The conmstructor of this class takes a JFrame object and an ArrayList of Item ob
 
 In all, this class provides a basic interface for managing a list of items that a user wants to purchase, allowing them to add items to a shopping cart and check out.
 
+## **JDBC class**
+
+The [JDBC.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/JDBC.java) which contains functions to interact with SQLite database.
+The Class contains public methods which creates a table in the database with given table name and SQL statement, inserts new user into the table with the provided information about user, and queries the given table and returns an list of data with specified column. It also checks if the inputted data already exists in the given data or not.
+
+The "establishConnection" which establishes a connection with SQLite database. 
 
 
