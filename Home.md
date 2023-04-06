@@ -1,4 +1,4 @@
-# **Welcome to the Clothing4You App!**
+## # **Welcome to the Clothing4You App!**
 
 Clothing4You is an application made to do shopping for our valued customers. It is a clothing app that will be easy to use and simple to buy clothing products for everyday life. It will display the latest fashion so that customers can follow the trend.
 
@@ -80,4 +80,18 @@ In all, this class provides a basic interface for managing a list of items that 
 The [JDBC.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/JDBC.java) which contains functions to interact with SQLite database.
 The Class contains public methods which creates a table in the database with given table name and SQL statement, inserts new user into the table with the provided information about user, and queries the given table and returns an list of data with specified column. It also checks if the inputted data already exists in the given data or not.
 
+## **Reviews class**
 
+The [Reviews.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/Reviews.java) defines a GUI dialog named "Review" that displays a list of sample product reviews and allows users to submit their reviews. The dialog contains two panels, "reviewPanel"
+and "formPanel".
+"reviewPanel" displays sample product reviews and contains "back" button to return to the previous catalog page."formPanel" contains input field for users to submit their reviews including a Name,Ratings and Review.
+Then user will be able to submit their review online.
+
+## **UserManager class**
+
+The [UserManager.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/UserManager.java) has class UserManager which contains methid for user registration and login functionally.
+The register() method takes in user information such as name, email, username, password and a table name. It establishes a connection to the database using JDBC and inserts the user information into the specified table.
+The login() method takes in a username, password, and a table name. It checks if the username and password exist in the specified table and displays a welcome message using 'JOptionPane'. It also creates an instance of the  'Catalog class'.
+
+## **GetNotifications class** 
+ The [GetNotifications.java](https://github.com/andrijaradiv/EECS3311GroupProject/blob/main/app/src/main/java/clothing4you/GetNotifications.java) defines a dialog box named 'GetNotifications' which is used to get an email address from the user and then insert it into the database. The dialog box contains a title, a "Back" button to go to the previous Catalog window, a form with an email address field, and a "Send Notifications" button to submit the email address. If the email field is empty, an error message is displayed. If the email address is valid, a success message is displayed and the form fields are reset.
